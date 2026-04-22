@@ -1,4 +1,5 @@
 [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/Fisher521/burn-mcp-recipes?style=social)](https://github.com/Fisher521/burn-mcp-recipes)
 
 # burn-mcp-recipes
 
@@ -46,6 +47,19 @@ These recipes use the following Burn MCP tools:
 | `move_bookmark` | Move a bookmark between spark/vault/burned |
 | `create_collection` | Create a new collection |
 | `list_collections` | List all collections |
+
+## Part of the Burn 451 OSS ecosystem
+
+- [burn-mcp-server](https://github.com/Fisher521/burn-mcp-server) — MCP server with 26 tools for Claude / Cursor / Windsurf
+- [reading-digest](https://github.com/Fisher521/reading-digest) — turn your reading list into a daily / weekly digest
+- [reading-filter](https://github.com/Fisher521/reading-filter) — AI prioritizer that scores your reading queue into MUST_READ / SKIM / SKIP tiers
+- [digest-or-burn](https://github.com/Fisher521/digest-or-burn) — burn-pile CLI for your markdown hoard (absorb, act, or burn)
+- [reading-routine](https://github.com/Fisher521/reading-routine) — daily triage CLI that feeds Claude Code Routines / cron / manual review
+- [pocket-to-burn](https://github.com/Fisher521/pocket-to-burn) — migrate your Pocket export to Burn 451 or any format
+- [readwise-to-burn](https://github.com/Fisher521/readwise-to-burn) — import your Readwise Reader library into Burn 451
+- [burn451-cli](https://github.com/Fisher521/burn451-cli) — terminal UI for Burn reading queue
+
+Learn more at [burn451.cloud](https://www.burn451.cloud/?ref=burn-mcp-recipes).
 
 ---
 
